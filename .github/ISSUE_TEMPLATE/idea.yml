@@ -1,0 +1,20 @@
+name: Suggest an idea
+description: A command or feature you wish Jemre had
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do by voice?
+      description: Tell me about the moment you needed it. That helps more than a finished design.
+    validations:
+      required: true
+  - type: input
+    id: phrase
+    attributes:
+      label: What would you say to Jemre?
+      placeholder: rotate this picture
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?

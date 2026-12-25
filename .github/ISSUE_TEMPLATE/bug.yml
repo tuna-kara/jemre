@@ -1,0 +1,45 @@
+name: Something doesn't work
+description: Jemre misheard you, did the wrong thing or stopped working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for telling me. Issues are public, so please leave out private information.
+  - type: input
+    id: said
+    attributes:
+      label: What did you say?
+      placeholder: open the second result
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Which language was Jemre using?
+      options: [English, Turkish]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Jemre version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac and macOS version
+      placeholder: MacBook Air M2, macOS 27.3
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Which app or website were you using?
