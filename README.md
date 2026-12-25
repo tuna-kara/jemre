@@ -14,7 +14,7 @@ Press one key and talk. Jemre opens your apps, moves your windows, searches the 
 
 ![Jemre searching Wikipedia, opening an article, pressing a link by its number, switching apps, changing a word, moving a window and tidying a desktop by voice](assets/demo.gif)
 
-<sub>Real screen recording on a demo screen, with pauses trimmed, some close-ups and slightly faster playback. The commands were spoken by a synthetic voice and fed to Jemre as audio. The desktop shown is a demo folder, and Jemre really moves its files. Web pages: [Wikipedia](https://en.wikipedia.org), text under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Watch as video](assets/demo.mp4)</sub>
+<sub>Real screen recording on a demo screen, with pauses trimmed, some close-ups and slightly faster playback. The commands were spoken by a synthetic voice and fed to Jemre as audio. The desktop shown is a demo folder, and Jemre really moves its files. Web pages: [Wikipedia](https://en.wikipedia.org), text under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Pictures on those pages are blurred. [Watch as video](assets/demo.mp4)</sub>
 
 ## It learns the way you talk
 
