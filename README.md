@@ -241,7 +241,7 @@ Every command below is built in, and the examples are only one way to say each o
 - ✅ **Timers ring** with their own alert, and you can snooze them
 - ✅ **A little companion** drops down, listens, asks and smiles
 - ✅ **A menu bar menu** that also lists what it could not do
-- ✅ **Settings** for the key, language, clipboard history and permissions
+- ✅ **Settings** for the key, language, clipboard history and permissions, with a button to send an idea
 - ✅ **Setup window** that explains each permission
 - ✅ **Asks for a missing permission** only when a command needs it, and helps you reopen the app
 - ✅ **Recovers** when the microphone is interrupted
@@ -264,7 +264,7 @@ If your Mac is set to Turkish, Jemre opens in Turkish. Otherwise it opens in Eng
 ## Straight talk
 
 - **Free, but not open source.** This repository holds the downloads, the documentation and your ideas. It does not contain the source code.
-- **It will mishear you sometimes,** most often on app and file names. Most testing used synthetic voices: in the latest full run, 93 to 97 percent of the spoken test sentences were heard and understood correctly. Real voices and rooms will vary.
+- **It will mishear you sometimes,** most often on app and file names. Most testing used synthetic voices: in the latest full run, 114 of 122 spoken test sentences (93 percent) were heard and understood correctly. Real voices and rooms will vary.
 - **It was built and measured on one Mac** (M4, 16 GB, macOS 27). Other Macs have not been tested yet.
 - **It asks for powerful permissions,** because pressing buttons and reading the screen requires them. [PRIVACY.md](PRIVACY.md) explains each one and what stops working without it.
 - **It is light when idle.** On that M4, as a share of one core: about 0% when not listening, 3 to 4.5% listening in a quiet room, about 25% while you speak.

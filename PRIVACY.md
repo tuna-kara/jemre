@@ -16,7 +16,7 @@ When a command needs something on the screen, Jemre looks at the names of the bu
 
 ## The internet
 
-Jemre itself does not send your data anywhere. When you say "go to YouTube" or "search Google for ...", it opens that page in your browser, and the website sees the visit as usual.
+Jemre itself does not send your data anywhere. When you say "go to YouTube" or "search Google for ...", it opens that page in your browser, and the website sees the visit as usual. The "Send an idea" button in Settings opens this GitHub page in your browser. Nothing is sent until you write and submit something there.
 
 ## What is stored on your Mac
 
