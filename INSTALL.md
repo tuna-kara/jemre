@@ -4,6 +4,7 @@
 
 - A Mac with Apple silicon and macOS 27 or later.
 - Turn on Dictation in **System Settings > Keyboard > Dictation**, and add the language you will speak (English, Turkish or both).
+- Recommended: turn on **Apple Intelligence** in System Settings. Jemre uses its on-device model to understand sentences that are not built-in commands and to learn most new ones. All 135 built-in commands work without it.
 
 ## Install
 
@@ -38,7 +39,7 @@ A setup window lists every permission Jemre can use. Allow the ones you want and
 <img src="assets/install-4-setup.png" width="400" alt="Jemre setup window listing the permissions, each with Allow and Not now">
 
 - **Accessibility:** on macOS 27, press **Add** under the list, choose Jemre, accept the warning and confirm.
-- **Screen Recording:** you may need to reopen Jemre after allowing it.
+- **Screen Recording:** lets Jemre read text on the screen with Apple Vision. You may need to reopen Jemre after allowing it.
 
 Then press the right ⌘ key once and say "what can I say". To stop, say "stop listening" or press the key twice. You can change the key in Jemre's Settings.
 
